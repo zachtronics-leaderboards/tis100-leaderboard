@@ -1,0 +1,40 @@
+@0
+
+
+@1
+ MOV UP DOWN
+
+@2
+ MOV -3 ACC
+ SUB UP
+ MOV ACC DOWN
+ MOV RIGHT DOWN
+
+@3
+ MOV UP LEFT
+
+@4
+
+
+@5
+ MOV UP RIGHT
+
+@6
+ JMP S
+
+-1: SUB ACC
+ 0: ADD UP
+ 1: MOV ACC DOWN
+S: MOV LEFT ACC
+ JRO UP
+
+@7
+
+
+@8
+
+
+@9
+ MOV UP DOWN
+
+@10
