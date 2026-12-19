@@ -1,0 +1,38 @@
+@0
+#209/5/12
+
+@1
+A: ADD LAST
+B: MOV ACC ANY
+MOV UP ACC
+JGZ A
+JMP B
+
+@2
+
+
+@3
+
+
+@4
+MOV ANY ANY
+
+@5
+MOV -1 DOWN
+
+@6
+
+
+@7
+
+
+@8
+MOV ANY ANY
+
+@9
+MOV ANY ACC
+SUB UP
+NOP
+MOV ACC ANY
+
+@10
