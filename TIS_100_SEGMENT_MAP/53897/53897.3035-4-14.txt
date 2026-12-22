@@ -1,0 +1,43 @@
+@0
+
+
+@1
+   SUB UP
+
+B: ADD 18
+   MOV ACC RIGHT
+   MOV 0 RIGHT
+   SUB 17
+  JLZ B
+
+   MOV -1 RIGHT
+
+@2
+MOV ACC DOWN
+MOV LEFT DOWN
+SUB ANY
+MOV  3 DOWN
+MOV -1 DOWN
+
+@3
+
+
+@4
+
+
+@5
+
+
+@6
+MOV UP ANY
+
+@7
+
+
+@8
+
+
+@9
+MOV UP DOWN
+
+@10
